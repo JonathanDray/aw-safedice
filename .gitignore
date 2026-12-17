@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+outputs/
+poc_2d_numpy/outputs/
+torch_6d/outputs/
+.DS_Store
+Thumbs.db
